@@ -1,5 +1,3 @@
-(Work in progress)
-
 To join the CCDI Federation, three steps are required:
 
 1. You must register your institution as one of the permissible values for the Institution CDE.
