@@ -1,4 +1,6 @@
 # Welcome to the ccdi-federation-api-spec wiki!
+
+To join the CCDI Federation, please [contact us](mailto:ncichildhoodcancerdatainitiative@mail.nih.gov)
  
 Please see individual Wiki pages for information on each endpoint. 
 <br><br>
