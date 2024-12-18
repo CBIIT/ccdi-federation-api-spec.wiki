@@ -25,7 +25,7 @@ This metadata element is defined by the caDSR as "The text for reporting informa
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 2572577 | C17998 | 02/11/2002 |
 | `American Indian or Alaska Native` | A person having origins in any of the original peoples of North and South America (including Central America) and who maintains tribal affiliation or community attachment. (OMB) | American Indian or Alaska Native | 2572232 | C41259 | 05/31/2002 |
 | `Asian` | A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent, including for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam. (OMB) | Asian | 2572233 | C41260 | 05/31/2002 |
-| `Black or African American` | A person having origins in any of the Black racial groups of Africa. Terms such as "Haitian" or "Negro" can be used in addition to "Black or African American". (OMB) | Black or African American | 2572313 | C16352 | 05/31/2002 |
+| `Asian` | A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent, including for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam. (OMB) | Asian | 2572233 | C41260 | 05/31/2002 |
 | `White` | Denotes person with European, Middle Eastern, or North African ancestral origin who identifies, or is identified, as White. | White | 2572236 | C41261 | 05/31/2002 |
 
 ### **`ethnicity`**
