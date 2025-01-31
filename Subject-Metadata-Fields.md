@@ -2,13 +2,13 @@
 
 **Formal Name: `caDSR CDE 6343385 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6343385%20and%20ver_nr=1))
 
-This metadata element is defined by the caDSR as "Sex of the subject as determined by the investigator." In particular, this field does not dictate the time period: whether it represents sex at birth, sex at sample collection, or any other determined time point. Further, the descriptions for F and M suggest that this term can represent biological sex distinctions.
+This metadata element is defined by the caDSR as "Sex of the subject as determined by the investigator." In particular, this field does not dictate the time period: whether it represents sex at birth, sex at sample collection, or any other determined time point. Further, the descriptions for F and M suggest that this term can represent either biological sex, cultural gender roles, or both. Thus, this field cannot be assumed to strictly represent biological sex.
 
 | Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
 |:-- | -- | -- | -- | -- | -- |
 | `U` | Not known, not observed, not recorded, or refused. | Unknown | 5682944 | C17998 | 06/27/2018 |
-| `F` | A person who belongs to the sex that normally produces ova. The term is used to indicate biological sex distinctions. | Female | 2567172 | C16576 | 06/27/2018 |
-| `M` | A person who belongs to the sex that normally produces sperm. The term is used to indicate biological sex distinctions. | Male | 2567171 | C20197 | 06/27/2018 |
+| `F` | A person who belongs to the sex that normally produces ova. The term is used to indicate biological sex distinctions, or cultural gender role distinctions, or both. | Female | 2567172 | C16576 | 06/27/2018 |
+| `M` | A person who belongs to the sex that normally produces sperm. The term is used to indicate biological sex distinctions, cultural gender role distinctions, or both. | Male | 2567171 | C20197 | 06/27/2018 |
 | `UNDIFFERENTIATED` | A person (one of unisexual specimens) who is born with genitalia and/or secondary sexual characteristics of indeterminate sex, or which combine features of both sexes. | Intersex | 2575558 | C45908 | 06/27/2018 |
 
 ### **`race`**
