@@ -171,6 +171,24 @@ This metadata element is defined by the caDSR as "Text term that represents the 
 | `Snap Frozen` | To freeze rapidly so as to preserve structure and prevent ice crystal formation. | Quick Freeze | 4399755 | C63521 | 02/07/2022 |
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 5682953 | C17998 | 02/07/2022 |
 
+### **`tumor_grade`**
+
+**Formal Name: `caDSR CDE 11325685 v2.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=11325685%20and%20ver_nr=2))
+
+This metadata element is defined by the caDSR as "A text term to express the degree of abnormality of cancer cells as a measure of differentiation and aggressiveness.".
+
+| Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
+|:-- | -- | -- | -- | -- | -- |
+| `G1 Low Grade` | A morphologic qualifier indicating that a cancerous lesion is well differentiated. | Grade 1 | 13270009 | C28077 | 03/03/2025 |
+| `G2 Intermediate Grade` | A morphologic qualifier indicating that a cancerous lesion is moderately differentiated. | Grade 2 | 5622672 | C28078 | 03/03/2025 |
+| `G3 High Grade` | A morphologic qualifier indicating that a cancerous lesion is poorly differentiated. | Grade 3 | 5622671 | C28079 | 03/03/2025 |
+| `G4 Anaplastic` | A morphologic qualifier indicating that a cancerous lesion is undifferentiated. | Grade 4 | 15872601 | C28082 | 03/03/2025 |
+| `GB Borderline` | A morphologic qualifier indicating that a neoplasm is of borderline malignancy. | Grade B | 6050322 | C113729 | 09/27/2022 |
+| `GX Grade Cannot Be Assessed` | A morphologic qualifier indicating that the grade of a neoplasm cannot be assessed. | Grade X | 10987209 | C113730 | 09/27/2022 |
+| `Not Applicable` | Determination of a value is not relevant in the current context. | Not Applicable | 7590024 | C48660 | 09/27/2022 |
+| `Not Reported` | Not provided or available. | Not Reported | 5612322 | C43234 | 03/27/2023 |
+| `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 5682953 | C17998 | 07/30/2023 |
+
 ### **`specimen_molecular_analyte_type`**
 
 **Formal Name: `caDSR CDE 15063661 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=15063661%20and%20ver_nr=1))
@@ -185,21 +203,17 @@ This metadata element is defined by the caDSR as "The sample or material being s
 
 ### **`tissue_type`**
 
-**Formal Name: `caDSR CDE 5432687 v2.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=5432687%20and%20ver_nr=2))
+**Formal Name: `caDSR CDE 14688604 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=14688604%20and%20ver_nr=1))
 
-This metadata element is defined by the caDSR as "Text term that represents a description of the kind of tissue collected with respect to disease status or proximity to tumor tissue."
+This metadata element is defined by the caDSR as "The category assigned to the cytologic atypia found in cellular molecules, cells, tissues, organs, body fluids, or body excretory products."
 
 | Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
 |:-- | -- | -- | -- | -- | -- |
-| `Not Reported` | Not provided or available. | Not Reported | 5612322 | C43234 | 10/03/2023 |
-| `Abnormal` | Deviating in any way from the state, position, structure, condition, behavior, or rule which is considered a norm. | Abnormal | 4265117 | C25401 | 08/25/2016 |
-| `Normal` | Being approximately average or within certain limits; conforming with or constituting a norm or standard or level or type or social norm. | Normal | 4494160 | C14165 | 08/25/2016 |
-| `Peritumoral` | Located in tissues surrounding a tumor. | Peritumoral | 4633527 | C119010 | 08/25/2016 |
-| `Tumor` | A tumor composed of atypical neoplastic, often pleomorphic cells that invade other tissues.  Malignant neoplasms usually metastasize to distant anatomic sites and may recur after excision.  The most common malignant neoplasms are carcinomas (adenocarcinomas or squamous cell carcinomas), Hodgkin's and non-Hodgkin's lymphomas, leukemias, melanomas, and sarcomas. -- 2004 | Malignant Neoplasm | 2749852 | C9305 | /25/2016 |
-| `Non-neoplastic` | An operation in which a term denies or inverts the meaning of another term or construction.: Exhibiting characteristics of independently proliferating cells, notably altered morphology, growth characteristics, and/or biochemical and molecular properties. | Non-Neoplastic | 5828001 | C25594:C45315 | 05/16/2017 |
-| `Unavailable` | The desired information is not available. | Unavailable | 5828000 | C126101 | 05/16/2017 |
-| `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 2572577 | C17998 | 05/16/2017 |
-| `Unspecified` | Not stated explicitly or in detail. | Unspecified | 2573360 | C38046 | 05/16/2017 |
+| `Not Reported` | Not provided or available. | Not Reported | 5612322 | C43234 | 01/18/2024 |
+| `Normal` | Tissue sample with cellular composition and architectural patterns expected for the particular anatomic site in which it belongs. There is no evidence of abnormal cellular infiltrates or tumor mass formation. | Normal Tissue Sample | 14741231 | C162623 | 01/31/2024 |
+| `Peritumoral` | A specimen comprised of morphologically normal tissue collected from the area immediately surrounding a tumor in an experimental subject. | Tumor-Adjacent Normal Specimen | 13332906 | C164032 | 01/18/2024 |
+| `Tumor` | A tissue sample, or entire tumor that is removed for microscopic examination. | Tumor Tissue | 3184945 | C18009 | 01/31/2024 |
+| `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 5682953 | C17998 | 05/16/2017 |
 
 ### **`tumor_classification`**
 
