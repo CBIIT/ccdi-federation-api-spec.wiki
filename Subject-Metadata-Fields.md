@@ -75,3 +75,7 @@ number of days.
 ### **`associated_diagnoses`**
 
 The diagnosis associated to the subject, whether they are directly for the subject or derived from a sample collected from the subject.
+
+
+### **`associated_diagnosis_categories`**
+The category for the associated diagnoses. They are defined [here](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=16607972%20and%20ver_nr=1)
